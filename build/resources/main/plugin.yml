@@ -1,0 +1,11 @@
+name: PortalPrevention
+version: '1.0-SNAPSHOT'
+
+main: lovelyylayna.gwdmoderate.gWDPortalPrevention.GWDPortalPrevention
+api-version: '1.21.11'
+load: POSTWORLD
+
+commands:
+  portalprevention:
+    description: "The portal prevention command."
+    permission: "portalprevention.auditor"
